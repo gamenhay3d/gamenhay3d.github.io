@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>STARBEAT LIVE - Hướng Dẫn & Tủ Đồ</title>
+<title>GAME NHẢY THEO NHẠC - Hướng Dẫn & Tủ Đồ</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:system-ui,-apple-system,sans-serif;background:radial-gradient(circle at top,#240b4c,#0b0318 70%);color:#fff;padding:14px 12px 40px;max-width:760px;margin:auto}
@@ -32,7 +32,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:radial-gradient(c
 </style>
 </head>
 <body>
-<div class="hd"><h1>✨ STARBEAT LIVE - SÂN KHẤU VŨ ĐẠO ✨</h1><p>Tương tác trực tiếp trên LIVE để nhân vật của bạn lên sàn nhảy ngay!</p></div>
+<div class="hd"><h1>✨ GAME NHẢY THEO NHẠC - SÂN KHẤU VŨ ĐẠO ✨</h1><p>Tương tác trực tiếp trên LIVE để nhân vật của bạn lên sàn nhảy ngay!</p></div>
 <div class="box"><h2>🎮 CÁCH THAM GIA VÀO SÀN & TƯƠNG TÁC</h2><div class="luat">
 <div class="the-luat"><b>💗 Thả đủ 20 Tim</b>Nhân vật của bạn tự động bước vào sàn nhảy.</div>
 <div class="the-luat"><b>💬 Bình luận bất kỳ</b>Chat câu bất kỳ để nhân vật lên sàn ngay lập tức.</div>
@@ -74,7 +74,7 @@ function showTab(t,btn){
       v.innerHTML+='<div class="item"><span class="badge">#'+x.stt+'</span><img src="tu-do-anh/'+x.id+'.jpg" onerror="this.onerror=null;this.src=\'./'+x.id+'.jpg\'"><div class="nm">'+x.ten+'</div></div>';
     });
   }else if(t==='canh'){
-    CANH.forEach((n,i)=>{
+    CANH.slice(0,19).forEach((n,i)=>{
       v.innerHTML+='<div class="item"><span class="badge">A'+(i+1)+'</span><img src="canh-anh/canh-'+(i+1)+'.jpg" onerror="this.onerror=null;this.src=\'./canh-'+(i+1)+'.jpg\'"><div class="nm">'+n+'</div></div>';
     });
   }else{
