@@ -1,0 +1,2697 @@
+{
+    "_ghi_chu":  "Tủ đồ STARBEAT. Muốn đổi quà cho bộ nào thì sửa \u0027qua\u0027 (tên hiện trên màn hình) và \u0027khop\u0027 (các chữ để nhận ra quà, viết không dấu, chữ thường). \u0027gioi\u0027 = nu hoặc nam. \u0027mac_dinh\u0027 = bộ phát sẵn cho người mới vào phòng. Mỗi mục có bản tiếng Anh (_en) và tiếng Thái (_th) để game đổi ngôn ngữ.",
+    "hanh_dong":  {
+                      "_ghi_chu":  "Mỗi việc gắn 1 món quà TikTok. qua = tên hiện trên màn hình, qua_en = tên TikTok gửi qua luồng dữ liệu, xu = giá. Đổi ở bảng điều khiển → 🎁 Bảng quà. Quà bất kỳ hoặc 100 tim = vào sàn + lên trước nhảy 10 giây.",
+                      "san_khau":  {
+                                       "ten":  "Nhảy solo",
+                                       "icon":  "🌹",
+                                       "qua":  "Rosa",
+                                       "khop":  [
+                                                    "rosa"
+                                                ],
+                                       "giay":  20,
+                                       "ten_en":  "Solo Stage 10s",
+                                       "ten_th":  "โซโล่บนเวที 10 วิ",
+                                       "qua_en":  "Rosa",
+                                       "qua_th":  "Rosa",
+                                       "xu":  10,
+                                       "anh":  "qua-anh/rosa.png",
+                                       "ten_zh":  [
+                                                      "单人舞台独舞 10秒",
+                                                      "罗莎玫瑰"
+                                                  ],
+                                       "qua_zh":  "Rosa"
+                                   },
+                      "buc_doi":  {
+                                      "ten":  "Nhảy đôi trên bục",
+                                      "icon":  "🧴",
+                                      "qua":  "Nước hoa",
+                                      "khop":  [
+                                                   "nuoc hoa",
+                                                   "perfume"
+                                               ],
+                                      "giay":  30,
+                                      "ten_en":  "Couple Dance",
+                                      "ten_th":  "เต้นคู่",
+                                      "qua_en":  "Perfume",
+                                      "qua_th":  "Perfume",
+                                      "xu":  20,
+                                      "anh":  "qua-anh/nuoc-hoa.png",
+                                      "ten_zh":  [
+                                                     "双人舞台共舞 10秒",
+                                                     "香水"
+                                                 ],
+                                      "qua_zh":  "Perfume"
+                                  },
+                      "lang_man":  {
+                                       "ten":  "Nhảy đôi lãng mạn",
+                                       "icon":  "🍩",
+                                       "qua":  "Bánh vòng",
+                                       "khop":  [
+                                                    "banh vong",
+                                                    "doughnut",
+                                                    "donut"
+                                                ],
+                                       "giay":  40,
+                                       "ten_en":  "Romantic Duet",
+                                       "ten_th":  "เต้นคู่โรแมนติก",
+                                       "qua_en":  "Doughnut",
+                                       "qua_th":  "Doughnut",
+                                       "xu":  30,
+                                       "anh":  "qua-anh/banh-vong.png",
+                                       "ten_zh":  [
+                                                      "浪漫双人舞 15秒",
+                                                      "甜甜圈"
+                                                  ],
+                                       "qua_zh":  "Doughnut"
+                                   },
+                      "party":  {
+                                    "ten":  "PARTY TIME",
+                                    "icon":  "💐",
+                                    "qua":  "Bó hoa",
+                                    "khop":  [
+                                                 "bo hoa",
+                                                 "bouquet",
+                                                 "flower bouquet"
+                                             ],
+                                    "giay":  50,
+                                    "ten_en":  "PARTY TIME",
+                                    "ten_th":  "PARTY TIME",
+                                    "qua_en":  "Bouquet",
+                                    "qua_th":  "Bouquet",
+                                    "xu":  100,
+                                    "anh":  "qua-anh/bo-hoa.png",
+                                    "ten_zh":  [
+                                                   "狂欢派对时间",
+                                                   "花束"
+                                               ],
+                                    "qua_zh":  "Bouquet"
+                                },
+                      "chup_anh":  {
+                                       "ten":  "Chụp ảnh",
+                                       "icon":  "🌹",
+                                       "qua":  "Hoa hồng",
+                                       "khop":  [
+                                                    "hoa hong",
+                                                    "rose"
+                                                ],
+                                       "ten_en":  "Solo Photo",
+                                       "ten_th":  "ถ่ายรูปเดี่ยว",
+                                       "qua_en":  "Rose",
+                                       "qua_th":  "Rose",
+                                       "xu":  1,
+                                       "anh":  "qua-anh/hoa-hong.png",
+                                       "ten_zh":  [
+                                                      "单人拍照",
+                                                      "玫瑰花"
+                                                  ],
+                                       "qua_zh":  "Rose",
+                                       "bat":  false
+                                   },
+                      "chup_doi":  {
+                                       "ten":  "Chụp ảnh đôi",
+                                       "icon":  "🍨",
+                                       "qua":  "Bing Chilling",
+                                       "khop":  [
+                                                    "bing chilling"
+                                                ],
+                                       "ten_en":  "Couple Photo",
+                                       "ten_th":  "ถ่ายรูปคู่",
+                                       "qua_en":  "Bing Chilling",
+                                       "qua_th":  "Bing Chilling",
+                                       "xu":  5,
+                                       "anh":  "qua-anh/bing-chilling.png",
+                                       "ten_zh":  [
+                                                      "双人合照",
+                                                      "桃子"
+                                                  ],
+                                       "qua_zh":  "Bing Chilling",
+                                       "bat":  false
+                                   },
+                      "doi_gioi":  {
+                                       "ten":  "Đổi đồ và giới tính",
+                                       "icon":  "🍀",
+                                       "qua":  "Cỏ bốn lá",
+                                       "khop":  [
+                                                    "co bon la",
+                                                    "four leaf clover",
+                                                    "lucky clover",
+                                                    "clover"
+                                                ],
+                                       "ten_en":  "Swap Gender",
+                                       "ten_th":  "สลับเพศ",
+                                       "qua_en":  "Four Leaf Clover",
+                                       "qua_th":  "Four Leaf Clover",
+                                       "xu":  10,
+                                       "anh":  "qua-anh/co-bon-la.png",
+                                       "ten_zh":  [
+                                                      "切换服装与性别",
+                                                      "GG"
+                                                  ],
+                                       "qua_zh":  "Four Leaf Clover"
+                                   },
+                      "_ghi_chu_ghep":  "Nhảy đôi, Nhảy đôi lãng mạn, Chụp ảnh đôi: người tặng chờ 1 bạn KHÁC GIỚI tặng cùng quà để ghép cặp; quá 2 phút tự ghép với 1 bạn khác giới trên sàn (đổi số phút: ?ghep=giây).",
+                      "chan":  {
+                                   "ten":  "Thêm hiệu ứng chân",
+                                   "ten_en":  "Foot Glow",
+                                   "ten_th":  "แสงใต้เท้า",
+                                   "icon":  "🥔",
+                                   "qua":  "Khoai tây",
+                                   "khop":  [
+                                                "potato",
+                                                "khoai tây"
+                                            ],
+                                   "xu":  5,
+                                   "qua_en":  "Potato",
+                                   "da_xac_nhan":  true,
+                                   "qua_th":  "Potato",
+                                   "anh":  "",
+                                   "ten_zh":  [
+                                                  "脚底光环特效",
+                                                  "TikTok"
+                                              ],
+                                   "qua_zh":  "Potato"
+                               },
+                      "zoom":  {
+                                   "ten":  "Zoom ưu tiên",
+                                   "ten_en":  "Priority Zoom 5s",
+                                   "ten_th":  "ซูมพิเศษ 5 วิ",
+                                   "icon":  "🫰",
+                                   "qua":  "Bắn tim",
+                                   "khop":  [
+                                                "ban tim",
+                                                "finger heart"
+                                            ],
+                                   "xu":  5,
+                                   "giay":  12,
+                                   "qua_en":  "Finger Heart",
+                                   "qua_th":  "Finger Heart",
+                                   "anh":  "qua-anh/ban-tim.png",
+                                   "ten_zh":  [
+                                                  "专属特写镜头 5秒",
+                                                  "比心"
+                                              ],
+                                   "qua_zh":  "Finger Heart"
+                               },
+                      "canh":  {
+                                   "ten":  "Thêm cánh",
+                                   "ten_en":  "Wings",
+                                   "ten_th":  "ปีก",
+                                   "icon":  "👌",
+                                   "qua":  "OK",
+                                   "khop":  [
+                                                "ok",
+                                                "okay"
+                                            ],
+                                   "xu":  5,
+                                   "qua_en":  "OK",
+                                   "qua_th":  "OK",
+                                   "anh":  "qua-anh/ok.png",
+                                   "ten_zh":  [
+                                                  "佩戴翅膀",
+                                                  "OK"
+                                              ],
+                                   "qua_zh":  "OK"
+                               }
+                  },
+    "phu_kien":  {
+                     "_ghi_chu":  "Đồ đeo thêm, giữ tới khi rời phòng (mặc bộ khác vẫn giữ). Cánh thiên thần và cánh bướm thay nhau.",
+                     "canh_thien_than":  {
+                                             "ten":  "Cánh thiên thần",
+                                             "icon":  "🪽",
+                                             "qua":  "Lông vũ",
+                                             "khop":  [
+                                                          "feather",
+                                                          "long vu",
+                                                          "thien than",
+                                                          "angel",
+                                                          "ขนนก"
+                                                      ],
+                                             "ten_en":  "Angel Wings",
+                                             "ten_th":  "ปีกนางฟ้า",
+                                             "qua_en":  "Feather",
+                                             "qua_th":  "ขนนก"
+                                         },
+                     "canh_buom":  {
+                                       "ten":  "Cánh bướm",
+                                       "icon":  "🧚",
+                                       "qua":  "Nàng tiên",
+                                       "khop":  [
+                                                    "fairy",
+                                                    "nang tien",
+                                                    "นางฟ้า"
+                                                ],
+                                       "ten_en":  "Butterfly Wings",
+                                       "ten_th":  "ปีกผีเสื้อ",
+                                       "qua_en":  "Fairy",
+                                       "qua_th":  "นางฟ้า"
+                                   },
+                     "non":  {
+                                 "ten":  "Nón neon",
+                                 "icon":  "🎩",
+                                 "qua":  "Mũ phù thủy",
+                                 "khop":  [
+                                              "witch hat",
+                                              "mu phu thuy",
+                                              "top hat",
+                                              "หมวกแม่มด"
+                                          ],
+                                 "ten_en":  "Neon Hat",
+                                 "ten_th":  "หมวกนีออน",
+                                 "qua_en":  "Witch Hat",
+                                 "qua_th":  "หมวกแม่มด"
+                             },
+                     "kiem":  {
+                                  "ten":  "Kiếm ánh sáng",
+                                  "icon":  "⚔️",
+                                  "qua":  "Kiếm",
+                                  "khop":  [
+                                               "sword",
+                                               "kiem",
+                                               "ดาบ"
+                                           ],
+                                  "ten_en":  "Light Sword",
+                                  "ten_th":  "ดาบแสง",
+                                  "qua_en":  "Sword",
+                                  "qua_th":  "ดาบ"
+                              },
+                     "chan":  {
+                                  "ten":  "Hào quang VIP vàng",
+                                  "icon":  "✨",
+                                  "qua":  "Kem",
+                                  "khop":  [
+                                               "ice cream",
+                                               "kem",
+                                               "cone",
+                                               "ไอศกรีม"
+                                           ],
+                                  "ten_en":  "Gold VIP Aura",
+                                  "ten_th":  "ออร่าทอง VIP",
+                                  "qua_en":  "Ice Cream",
+                                  "qua_th":  "ไอศกรีม"
+                              }
+                 },
+    "mac_dinh":  {
+                     "nu":  [
+                                "au-new-01",
+                                "au-new-02",
+                                "au-new-03",
+                                "au-new-04",
+                                "au-vrm-nu-01",
+                                "au-vrm-nu-01-vang",
+                                "au-vrm-nu-01-do",
+                                "au-vrm-nu-01-xanh-duong",
+                                "au-vrm-nu-01-xanh-la",
+                                "au-vrm-nu-01-tim",
+                                "au-vrm-nu-02",
+                                "au-vrm-nu-03",
+                                "au-vrm-nu-06",
+                                "au-vrm-nu-07",
+                                "au-nu-03",
+                                "vrm-moi-05",
+                                "vrm-moi-16",
+                                "au-new-05"
+                            ],
+                     "nam":  [
+                                 "nam-17-hologram",
+                                 "nam-20-trang-do",
+                                 "nam-21-street-trang",
+                                 "nam-18-cyber",
+                                 "nam-23-jersey",
+                                 "au-new-06",
+                                 "au-vrm-nam-01",
+                                 "au-vrm-nam-02",
+                                 "au-vrm-nam-03",
+                                 "au-vrm-nam-04",
+                                 "au-nam-01",
+                                 "au-nam-02",
+                                 "au-nam-03",
+                                 "au-nam-04",
+                                 "vrm-moi-14",
+                                 "nam-11-xich-trang",
+                                 "nam-12-bac-runway",
+                                 "nam-13-cargo-den",
+                                 "nam-14-giap-bac",
+                                 "nam-15-warning",
+                                 "nam-16-da-do",
+                                 "nam-19-choang-do",
+                                 "nam-22-den-goggle",
+                                 "nam-24-newsboy"
+                             ]
+                 },
+    "bo":  [
+               {
+                   "id":  "au-new-01",
+                   "ten":  "Au Cyber Coat",
+                   "ten_en":  "Au Cyber Coat",
+                   "ten_th":  "ไซเบอร์โค้ท",
+                   "ten_zh":  "劲舞赛博风衣",
+                   "gioi":  "nu",
+                   "icon":  "⚡",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nu-09-techwear-lime",
+                   "trang_phuc":  {
+                                      "toc":  "#7dfcff",
+                                      "anh_au":  {
+                                                     "Bottoms":  "trang-phuc-au/au-new-01_Bottoms.png",
+                                                     "Tops":  "trang-phuc-au/au-new-01_Tops.png",
+                                                     "Shoes":  "trang-phuc-au/au-new-01_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-new",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-new-02",
+                   "ten":  "Au Thiên Thần Trắng",
+                   "ten_en":  "Au White Angel",
+                   "ten_th":  "นางฟ้าขาว Au",
+                   "ten_zh":  "劲舞白天使裙",
+                   "gioi":  "nu",
+                   "icon":  "🤍",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nu-06-vay-donut",
+                   "trang_phuc":  {
+                                      "toc":  "#fff5cc",
+                                      "anh_au":  {
+                                                     "Bottoms":  "trang-phuc-au/au-new-02_Bottoms.png",
+                                                     "Tops":  "trang-phuc-au/au-new-02_Tops.png",
+                                                     "Shoes":  "trang-phuc-au/au-new-02_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-new",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-new-03",
+                   "ten":  "Au Thiên Thần Đen",
+                   "ten_en":  "Au Black Angel",
+                   "ten_th":  "นางฟ้าดำ Au",
+                   "ten_zh":  "劲舞黑天使裙",
+                   "gioi":  "nu",
+                   "icon":  "🖤",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nu-07-vay-ruby",
+                   "trang_phuc":  {
+                                      "toc":  "#2b1d38",
+                                      "anh_au":  {
+                                                     "Bottoms":  "trang-phuc-au/au-new-03_Bottoms.png",
+                                                     "Tops":  "trang-phuc-au/au-new-03_Tops.png",
+                                                     "Shoes":  "trang-phuc-au/au-new-03_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-new",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-new-04",
+                   "ten":  "Au Trái Tim Hồng",
+                   "ten_en":  "Au Pink Heart",
+                   "ten_th":  "หัวใจชมพู Au",
+                   "ten_zh":  "劲舞甜心粉裙",
+                   "gioi":  "nu",
+                   "icon":  "💖",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nu-05-thuy-thu-keo",
+                   "trang_phuc":  {
+                                      "toc":  "#ff9be6",
+                                      "anh_au":  {
+                                                     "Bottoms":  "trang-phuc-au/au-new-04_Bottoms.png",
+                                                     "Tops":  "trang-phuc-au/au-new-04_Tops.png",
+                                                     "Shoes":  "trang-phuc-au/au-new-04_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-new",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-01",
+                   "ten":  "Au Neko Maid",
+                   "ten_en":  "Au Neko Maid",
+                   "ten_th":  "เนโกะเมด Au",
+                   "ten_zh":  "劲舞猫娘女仆",
+                   "gioi":  "nu",
+                   "icon":  "🐱",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-01",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-01-vang",
+                   "ten":  "Au Neko Maid Vàng",
+                   "ten_en":  "Au Neko Maid Gold",
+                   "ten_th":  "เนโกะเมด Au",
+                   "ten_zh":  "劲舞猫娘女仆",
+                   "gioi":  "nu",
+                   "icon":  "💛",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-01",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-01-do",
+                   "ten":  "Au Neko Maid Đỏ",
+                   "ten_en":  "Au Neko Maid Red",
+                   "ten_th":  "เนโกะเมด Au",
+                   "ten_zh":  "劲舞猫娘女仆",
+                   "gioi":  "nu",
+                   "icon":  "❤️",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-01",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-01-xanh-duong",
+                   "ten":  "Au Neko Maid Xanh Da Trời",
+                   "ten_en":  "Au Neko Maid Sky Blue",
+                   "ten_th":  "เนโกะเมด Au",
+                   "ten_zh":  "劲舞猫娘女仆",
+                   "gioi":  "nu",
+                   "icon":  "💙",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-01",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-01-xanh-la",
+                   "ten":  "Au Neko Maid Xanh Lá",
+                   "ten_en":  "Au Neko Maid Emerald",
+                   "ten_th":  "เนโกะเมด Au",
+                   "ten_zh":  "劲舞猫娘女仆",
+                   "gioi":  "nu",
+                   "icon":  "💚",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-01",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-01-tim",
+                   "ten":  "Au Neko Maid Tím",
+                   "ten_en":  "Au Neko Maid Purple",
+                   "ten_th":  "เนโกะเมด Au",
+                   "ten_zh":  "劲舞猫娘女仆",
+                   "gioi":  "nu",
+                   "icon":  "💜",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-01",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-02",
+                   "ten":  "Au Rosellia Idol",
+                   "ten_en":  "Au Rosellia Idol",
+                   "ten_th":  "โรเซเลีย Au",
+                   "ten_zh":  "劲舞蔷薇偶像",
+                   "gioi":  "nu",
+                   "icon":  "🌹",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-02",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-03",
+                   "ten":  "Au Miku Idol",
+                   "ten_en":  "Au Miku Idol",
+                   "ten_th":  "มิคุ Au",
+                   "ten_zh":  "劲舞初音偶像",
+                   "gioi":  "nu",
+                   "icon":  "🎤",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-03",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-06",
+                   "ten":  "Au Nee Cat",
+                   "ten_en":  "Au Nee Cat",
+                   "ten_th":  "นีแคท Au",
+                   "ten_zh":  "劲舞萌猫少女",
+                   "gioi":  "nu",
+                   "icon":  "🎀",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-06",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nu-07",
+                   "ten":  "Au Yukitsubaki",
+                   "ten_en":  "Au Yukitsubaki",
+                   "ten_th":  "ยูกิซึบากิ",
+                   "ten_zh":  "劲舞雪椿少女",
+                   "gioi":  "nu",
+                   "icon":  "❄️",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nu-07",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-nu-03",
+                   "ten":  "Au Camo Hồng",
+                   "ten_en":  "Au Pink Camo",
+                   "ten_th":  "ลายพรางชมพู",
+                   "ten_zh":  "劲舞粉迷彩",
+                   "gioi":  "nu",
+                   "icon":  "🌸",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nu-03-hologram",
+                   "trang_phuc":  {
+                                      "toc":  "#f4d58a",
+                                      "anh_au":  {
+                                                     "Tops":  "trang-phuc-au/au-nu-03_Tops.png",
+                                                     "Bottoms":  "trang-phuc-au/au-nu-03_Bottoms.png",
+                                                     "Shoes":  "trang-phuc-au/au-nu-03_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-pack",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "vrm-moi-05",
+                   "ten":  "Trang Phuc Moi 05",
+                   "ten_en":  "New Outfit 05",
+                   "ten_th":  "ชุดใหม่ 05",
+                   "ten_zh":  "新服装 05",
+                   "gioi":  "nu",
+                   "icon":  "✨",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "vrm-moi-05",
+                   "trang_phuc":  {
+
+                                  },
+                   "nhom":  "vrm-moi",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "vrm-moi-16",
+                   "ten":  "Trang Phuc Moi 16",
+                   "ten_en":  "New Outfit 16",
+                   "ten_th":  "ชุดใหม่ 16",
+                   "ten_zh":  "新服装 16",
+                   "gioi":  "nu",
+                   "icon":  "✨",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "vrm-moi-16",
+                   "trang_phuc":  {
+
+                                  },
+                   "nhom":  "vrm-moi",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-new-05",
+                   "ten":  "Au Hoodie Trái Tim",
+                   "ten_en":  "Au Heart Hoodie",
+                   "ten_th":  "ฮู้ดหัวใจ Au",
+                   "ten_zh":  "劲舞爱心卫衣",
+                   "gioi":  "nu",
+                   "icon":  "💗",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nu-02-hong-dien",
+                   "trang_phuc":  {
+                                      "toc":  "#ffb6d9",
+                                      "anh_au":  {
+                                                     "Bottoms":  "trang-phuc-au/au-new-05_Bottoms.png",
+                                                     "Tops":  "trang-phuc-au/au-new-05_Tops.png",
+                                                     "Shoes":  "trang-phuc-au/au-new-05_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-new",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-17-hologram",
+                   "ten":  "Hologram Đính Đá",
+                   "gioi":  "nam",
+                   "icon":  "🌈",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Holo Jewel",
+                   "ten_th":  "Holo Jewel",
+                   "qua_en":  "Boxing Gloves",
+                   "qua_th":  "นวมชกมวย",
+                   "giay":  "giay-05",
+                   "dang":  "nam-01-ao-phao-vang",
+                   "quan":  "quan-05",
+                   "trang_phuc":  {
+                                      "toc":  "#f6f0d8",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "holo",
+                                                      "mau":  "#ffffff"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "holo",
+                                                      "mau":  "#ffffff"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#dfe6f0"
+                                                  }
+                                              ],
+                                      "kinh_ram":  "#1a1426",
+                                      "giay_doc":  {
+                                                       "kieu":  "sneaker",
+                                                       "mau":  "#dfe6f0",
+                                                       "de":  "#ffffff",
+                                                       "vien":  "#7fd8ff",
+                                                       "cao":  0.045
+                                                   }
+                                  },
+                   "mau_quan":  "#ffffff",
+                   "nhom":  "mau-khach",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-20-trang-do",
+                   "ten":  "Trắng Dây Đỏ",
+                   "gioi":  "nam",
+                   "icon":  "🤍",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "White Red Straps",
+                   "ten_th":  "White Red Straps",
+                   "qua_en":  "Galaxy",
+                   "qua_th":  "กาแล็กซี่",
+                   "giay":  "giay-08",
+                   "dang":  "nam-06-ao-khoac-tim",
+                   "trang_phuc":  {
+                                      "toc":  "#2a2a30",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#f4f4f8"
+                                                  },
+                                                  {
+                                                      "tu":  "Onepiece",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#f2f2f4"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#f2f2f4"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "tron",
+                                                      "mau":  "#ffffff"
+                                                  }
+                                              ],
+                                      "day_nguc":  {
+                                                       "kieu":  "da",
+                                                       "mau":  "#c0101e"
+                                                   },
+                                      "that_lung":  "#c0101e",
+                                      "giay_doc":  {
+                                                       "kieu":  "sneaker",
+                                                       "mau":  "#ffffff",
+                                                       "de":  "#ffffff",
+                                                       "vien":  "#d11a2a",
+                                                       "cao":  0.04
+                                                   }
+                                  },
+                   "nhom":  "mau-khach",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-21-street-trang",
+                   "ten":  "Street Trắng Cap",
+                   "gioi":  "nam",
+                   "icon":  "🧢",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "White Street Cap",
+                   "ten_th":  "White Street Cap",
+                   "qua_en":  "Dragon",
+                   "qua_th":  "มังกร",
+                   "giay":  "giay-08",
+                   "dang":  "nam-09-thun-trang",
+                   "bst":  "dac-trung",
+                   "quan":  "quan-01",
+                   "mau_quan":  "#eef0f6",
+                   "trang_phuc":  {
+                                      "toc":  "#1a1a20",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#f6f6f8"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "jean",
+                                                      "mau":  "#e6ecf6"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#f4f4f6"
+                                                  }
+                                              ],
+                                      "mu_luoi_trai":  "#141418",
+                                      "mu_nguoc":  true,
+                                      "giay_doc":  {
+                                                       "kieu":  "sneaker",
+                                                       "mau":  "#f4f4f6",
+                                                       "de":  "#e8e8ea",
+                                                       "vien":  "#1a1a1e",
+                                                       "cao":  0.05
+                                                   }
+                                  },
+                   "nhom":  "dac-trung",
+                   "toc_kieu":  "nam-08-kimono-ngoc",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-18-cyber",
+                   "ten":  "Giáp Cyber Neon",
+                   "gioi":  "nam",
+                   "icon":  "🤖",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Cyber Neon Armor",
+                   "ten_th":  "Cyber Neon Armor",
+                   "qua_en":  "Rocket",
+                   "qua_th":  "จรวด",
+                   "giay":  "giay-05",
+                   "dang":  "nam-05-techwear-cyan",
+                   "trang_phuc":  {
+                                      "toc":  "#121216",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Onepiece",
+                                                      "kieu":  "jean",
+                                                      "mau":  "#3a4658"
+                                                  },
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#2a3038"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#20242c"
+                                                  }
+                                              ],
+                                      "giap":  {
+                                                   "mau":  "#d8dee8",
+                                                   "neon":  "#ff3cc7"
+                                               },
+                                      "gang_tay":  "#222228",
+                                      "giay_doc":  {
+                                                       "kieu":  "sneaker_cao",
+                                                       "mau":  "#20242c",
+                                                       "de":  "#2a3038",
+                                                       "vien":  "#3cd8ff",
+                                                       "cao":  0.045
+                                                   }
+                                  },
+                   "nhom":  "mau-khach",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-23-jersey",
+                   "ten":  "Jersey Đỏ Trắng",
+                   "gioi":  "nam",
+                   "icon":  "🏀",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Red White Jersey",
+                   "ten_th":  "Red White Jersey",
+                   "qua_en":  "Microphone",
+                   "qua_th":  "ไมโครโฟน",
+                   "giay":  "giay-02",
+                   "dang":  "nam-02-neon-track",
+                   "bst":  "dac-trung",
+                   "quan":  "quan-05",
+                   "mau_quan":  "#f4f4f6",
+                   "trang_phuc":  {
+                                      "toc":  "#2a1a14",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#d0142a"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#f4f4f6"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#ffffff"
+                                                  }
+                                              ],
+                                      "mu_luoi_trai":  "#f4f4f6",
+                                      "vong_tay":  "#d0142a",
+                                      "giay_doc":  {
+                                                       "kieu":  "sneaker_cao",
+                                                       "mau":  "#ffffff",
+                                                       "de":  "#ffffff",
+                                                       "vien":  "#d0142a",
+                                                       "cao":  0.04
+                                                   }
+                                  },
+                   "nhom":  "dac-trung",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-new-06",
+                   "ten":  "Au Nam Xanh Tím",
+                   "ten_en":  "Au Blue Purple",
+                   "ten_th":  "น้ำเงินม่วง Au",
+                   "ten_zh":  "劲舞蓝紫潮装",
+                   "gioi":  "nam",
+                   "icon":  "💜",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nam-06-ao-khoac-tim",
+                   "trang_phuc":  {
+                                      "toc":  "#a78bfa",
+                                      "anh_au":  {
+                                                     "Bottoms":  "trang-phuc-au/au-new-06_Bottoms.png",
+                                                     "Tops":  "trang-phuc-au/au-new-06_Tops.png",
+                                                     "Shoes":  "trang-phuc-au/au-new-06_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-new",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nam-01",
+                   "ten":  "Au Nam Rồng Đỏ A",
+                   "ten_en":  "Au Red Dragon A",
+                   "ten_th":  "มังกรแดง A",
+                   "ten_zh":  "劲舞赤龙少年A",
+                   "gioi":  "nam",
+                   "icon":  "🐉",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nam-01",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nam-02",
+                   "ten":  "Au Nam Rồng Đỏ B",
+                   "ten_en":  "Au Red Dragon B",
+                   "ten_th":  "มังกรแดง B",
+                   "ten_zh":  "劲舞赤龙少年B",
+                   "gioi":  "nam",
+                   "icon":  "🔥",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nam-02",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nam-03",
+                   "ten":  "Au Nam Wine Cool",
+                   "ten_en":  "Au Boy Wine",
+                   "ten_th":  "ไวน์ Au",
+                   "ten_zh":  "劲舞酷帅少年",
+                   "gioi":  "nam",
+                   "icon":  "🍷",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nam-03",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-vrm-nam-04",
+                   "ten":  "Au Nam Hawaii",
+                   "ten_en":  "Au Boy Hawaii",
+                   "ten_th":  "ฮาวาย Au",
+                   "ten_zh":  "劲舞夏威夷风",
+                   "gioi":  "nam",
+                   "icon":  "🌴",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "au-vrm-nam-04",
+                   "nhom":  "au-vrm",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-nam-01",
+                   "ten":  "Au Nam Thể Thao Xanh",
+                   "ten_en":  "Au Boy Cyan Sport",
+                   "ten_th":  "สปอร์ตชายฟ้า",
+                   "ten_zh":  "劲舞男青蓝运动",
+                   "gioi":  "nam",
+                   "icon":  "💙",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nam-05-techwear-cyan",
+                   "trang_phuc":  {
+                                      "toc":  "#3cd8ff",
+                                      "anh_au":  {
+                                                     "Tops":  "trang-phuc-au/au-nam-01_Tops.png",
+                                                     "Bottoms":  "trang-phuc-au/au-nam-01_Bottoms.png",
+                                                     "Shoes":  "trang-phuc-au/au-nam-01_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-pack",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-nam-02",
+                   "ten":  "Au Nam Camo Đỏ",
+                   "ten_en":  "Au Boy Red Camo",
+                   "ten_th":  "ลายพรางชายแดง",
+                   "ten_zh":  "劲舞男红迷彩",
+                   "gioi":  "nam",
+                   "icon":  "🔥",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nam-10-camo-neon",
+                   "trang_phuc":  {
+                                      "toc":  "#1c1418",
+                                      "anh_au":  {
+                                                     "Tops":  "trang-phuc-au/au-nam-02_Tops.png",
+                                                     "Bottoms":  "trang-phuc-au/au-nam-02_Bottoms.png",
+                                                     "Shoes":  "trang-phuc-au/au-nam-02_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-pack",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-nam-03",
+                   "ten":  "Au Nam Jacket Xanh",
+                   "ten_en":  "Au Boy Green Jacket",
+                   "ten_th":  "แจ็คเก็ตชายเขียว",
+                   "ten_zh":  "劲舞男绿夹克",
+                   "gioi":  "nam",
+                   "icon":  "💚",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nam-02-neon-track",
+                   "trang_phuc":  {
+                                      "toc":  "#e8f4ff",
+                                      "anh_au":  {
+                                                     "Tops":  "trang-phuc-au/au-nam-03_Tops.png",
+                                                     "Bottoms":  "trang-phuc-au/au-nam-03_Bottoms.png",
+                                                     "Shoes":  "trang-phuc-au/au-nam-03_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-pack",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "au-nam-04",
+                   "ten":  "Au Nam Hoodie Đen",
+                   "ten_en":  "Au Boy Rainbow Hoodie",
+                   "ten_th":  "ฮู้ดชายเรนโบว์",
+                   "ten_zh":  "劲舞男彩虹卫衣",
+                   "gioi":  "nam",
+                   "icon":  "🎧",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "nam-07-hoodie-neon",
+                   "trang_phuc":  {
+                                      "toc":  "#ffd34d",
+                                      "anh_au":  {
+                                                     "Tops":  "trang-phuc-au/au-nam-04_Tops.png",
+                                                     "Bottoms":  "trang-phuc-au/au-nam-04_Bottoms.png",
+                                                     "Shoes":  "trang-phuc-au/au-nam-04_Shoes.png"
+                                                 }
+                                  },
+                   "nhom":  "au-pack",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "vrm-moi-14",
+                   "ten":  "Au Nam Vest Sọc Nghệ Thuật",
+                   "ten_en":  "Au Stripe Suit",
+                   "ten_th":  "ชุดใหม่ 14",
+                   "ten_zh":  "新服装 14",
+                   "gioi":  "nam",
+                   "icon":  "✨",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "qua_en":  "Bing Chilling",
+                   "qua_th":  "Bing Chilling",
+                   "qua_zh":  "冰淇淋",
+                   "dang":  "vrm-moi-14",
+                   "trang_phuc":  {
+
+                                  },
+                   "nhom":  "vrm-moi",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           },
+                   "mat":  "",
+                   "toc_kieu":  "nam-05-techwear-cyan"
+               },
+               {
+                   "id":  "nam-11-xich-trang",
+                   "ten":  "Xích Bạc Cargo Trắng",
+                   "gioi":  "nam",
+                   "icon":  "⛓️",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Silver Chain Cargo",
+                   "ten_th":  "โซ่เงินคาร์โก้ขาว",
+                   "qua_en":  "Dragon",
+                   "qua_th":  "มังกร",
+                   "giay":  "giay-08",
+                   "dang":  "nam-09-thun-trang",
+                   "trang_phuc":  {
+                                      "toc":  "#e9e9f2",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "luoi",
+                                                      "mau":  "#2a2a30"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#f2f2f4"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "tron",
+                                                      "mau":  "#f2f2f5"
+                                                  }
+                                              ],
+                                      "xich_nguc":  "#dcdce8",
+                                      "vong_tay":  "#111111",
+                                      "gang_tay":  "#151515",
+                                      "tui_hop":  "#ececf0",
+                                      "that_lung":  "#f0f0f2",
+                                      "choker":  "#111111",
+                                      "giay_doc":  {
+                                                       "kieu":  "sneaker_cao",
+                                                       "mau":  "#f2f2f5",
+                                                       "de":  "#ffffff",
+                                                       "vien":  "#2a2a30",
+                                                       "cao":  0.04
+                                                   }
+                                  },
+                   "quan":  "quan-01",
+                   "mau_quan":  "#f4f4f6",
+                   "nhom":  "mau-khach",
+                   "mat":  "mat01",
+                   "trang_diem":  {
+                                      "phan":  "#8a3fd1",
+                                      "phanDam":  0.7,
+                                      "son":  "#c4124a",
+                                      "sonDam":  0.8,
+                                      "ma":  "#ff6f9a",
+                                      "mad":  0.35
+                                  },
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-12-bac-runway",
+                   "ten":  "Bạc Runway",
+                   "gioi":  "nam",
+                   "icon":  "🪩",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Silver Runway",
+                   "ten_th":  "Silver Runway",
+                   "qua_en":  "Cap",
+                   "qua_th":  "หมวกแก๊ป",
+                   "giay":  "giay-08",
+                   "dang":  "nam-03-graffiti",
+                   "quan":  "quan-01",
+                   "trang_phuc":  {
+                                      "toc":  "#f2d58a",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#d4dae4"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#a2a2aa"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "tron",
+                                                      "mau":  "#8a8a92"
+                                                  }
+                                              ],
+                                      "that_lung":  "#cfd6e0",
+                                      "giay_doc":  {
+                                                       "kieu":  "sneaker",
+                                                       "mau":  "#8a8a92",
+                                                       "de":  "#2a2a30",
+                                                       "vien":  "#c8ccd6",
+                                                       "cao":  0.035
+                                                   }
+                                  },
+                   "mau_quan":  "#a2a2aa",
+                   "nhom":  "mau-khach",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-13-cargo-den",
+                   "ten":  "Cargo Đen Dây Đai",
+                   "gioi":  "nam",
+                   "icon":  "🖤",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Black Strap Cargo",
+                   "ten_th":  "Black Strap Cargo",
+                   "qua_en":  "Microphone",
+                   "qua_th":  "ไมโครโฟน",
+                   "giay":  "giay-08",
+                   "dang":  "nam-02-neon-track",
+                   "quan":  "quan-05",
+                   "trang_phuc":  {
+                                      "toc":  "#e8c070",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#f4f4f8"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#1a1a1e"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#141416"
+                                                  }
+                                              ],
+                                      "day_treo":  "#2a2a2e",
+                                      "tui_hop":  "#1c1c20",
+                                      "that_lung":  "#111111",
+                                      "gang_dai":  "#111111",
+                                      "giay_doc":  {
+                                                       "kieu":  "boot",
+                                                       "mau":  "#141416",
+                                                       "de":  "#1c1c20",
+                                                       "vien":  "#3a3a40",
+                                                       "cao":  0.045
+                                                   }
+                                  },
+                   "mau_quan":  "#1a1a1e",
+                   "nhom":  "mau-khach",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-14-giap-bac",
+                   "ten":  "Giáp Bạc Trùm Đầu",
+                   "gioi":  "nam",
+                   "icon":  "🛡️",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Silver Hood Armor",
+                   "ten_th":  "Silver Hood Armor",
+                   "qua_en":  "Medal",
+                   "qua_th":  "เหรียญรางวัล",
+                   "dang":  "nam-07-hoodie-neon",
+                   "giay":  "giay-03",
+                   "trang_phuc":  {
+                                      "toc":  "#f4f4f8",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#aab0bc"
+                                                  },
+                                                  {
+                                                      "tu":  "Onepiece",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#151518"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#151518"
+                                                  }
+                                              ],
+                                      "gang_dai":  "#c8ccd6",
+                                      "choker":  "#c8ccd6",
+                                      "giay_doc":  {
+                                                       "kieu":  "de",
+                                                       "mau":  "#151518",
+                                                       "de":  "#aab0bc",
+                                                       "vien":  "#3cd8ff",
+                                                       "cao":  0.045
+                                                   }
+                                  },
+                   "nhom":  "mau-khach",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-15-warning",
+                   "ten":  "Băng Vàng WARNING",
+                   "gioi":  "nam",
+                   "icon":  "⚠️",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Warning Tape",
+                   "ten_th":  "Warning Tape",
+                   "qua_en":  "Guitar",
+                   "qua_th":  "กีตาร์",
+                   "giay":  "giay-08",
+                   "dang":  "nam-04-caro-punk",
+                   "quan":  "quan-03",
+                   "trang_phuc":  {
+                                      "toc":  "#e6c27a",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "luoi",
+                                                      "mau":  "#1c1c20"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#141416"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#111113"
+                                                  }
+                                              ],
+                                      "day_nguc":  {
+                                                       "kieu":  "bang"
+                                                   },
+                                      "that_lung":  "#111111",
+                                      "day_treo":  "#ffd400",
+                                      "giay_doc":  {
+                                                       "kieu":  "boot",
+                                                       "mau":  "#111113",
+                                                       "de":  "#1c1c20",
+                                                       "vien":  "#ffd400",
+                                                       "cao":  0.045
+                                                   }
+                                  },
+                   "mau_quan":  "#18181a",
+                   "nhom":  "mau-khach",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-16-da-do",
+                   "ten":  "Áo Da Đỏ",
+                   "gioi":  "nam",
+                   "icon":  "🔴",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Red Leather",
+                   "ten_th":  "Red Leather",
+                   "qua_en":  "Lantern",
+                   "qua_th":  "โคมไฟ",
+                   "giay":  "giay-09",
+                   "dang":  "nam-08-khoac-phoi-mau",
+                   "trang_phuc":  {
+                                      "toc":  "#151218",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#b3121e"
+                                                  },
+                                                  {
+                                                      "tu":  "Onepiece",
+                                                      "kieu":  "luoi",
+                                                      "mau":  "#18181c"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#141416"
+                                                  }
+                                              ],
+                                      "gang_tay":  "#111111",
+                                      "that_lung":  "#2a2a2e",
+                                      "giay_doc":  {
+                                                       "kieu":  "boot",
+                                                       "mau":  "#141416",
+                                                       "de":  "#18181c",
+                                                       "vien":  "#b3121e",
+                                                       "cao":  0.035
+                                                   }
+                                  },
+                   "nhom":  "mau-khach",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-19-choang-do",
+                   "ten":  "Choàng Đỏ Cargo",
+                   "gioi":  "nam",
+                   "icon":  "🧛",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Red Cape Cargo",
+                   "ten_th":  "Red Cape Cargo",
+                   "qua_en":  "Headphones",
+                   "qua_th":  "หูฟัง",
+                   "giay":  "giay-08",
+                   "dang":  "nam-10-camo-neon",
+                   "quan":  "quan-02",
+                   "trang_phuc":  {
+                                      "toc":  "#5a0a14",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#151518"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#1a1a1e"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#2a1410"
+                                                  }
+                                              ],
+                                      "ao_choang":  "#c0101e",
+                                      "tui_hop":  "#8a0f18",
+                                      "day_treo":  "#a01020",
+                                      "choker":  "#111111",
+                                      "giay_doc":  {
+                                                       "kieu":  "boot",
+                                                       "mau":  "#2a1410",
+                                                       "de":  "#1a1a1e",
+                                                       "vien":  "#c4102a",
+                                                       "cao":  0.035
+                                                   }
+                                  },
+                   "mau_quan":  "#1a1a1e",
+                   "nhom":  "mau-khach",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-22-den-goggle",
+                   "ten":  "Đen Toàn Tập Goggle",
+                   "gioi":  "nam",
+                   "icon":  "🕶️",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "All Black Goggles",
+                   "ten_th":  "All Black Goggles",
+                   "qua_en":  "Medal",
+                   "qua_th":  "เหรียญรางวัล",
+                   "dang":  "nam-07-hoodie-neon",
+                   "bst":  "dac-trung",
+                   "giay":  "giay-08",
+                   "trang_phuc":  {
+                                      "toc":  "#e8e8f0",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#18181c"
+                                                  },
+                                                  {
+                                                      "tu":  "Onepiece",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#141416"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "bong",
+                                                      "mau":  "#111113"
+                                                  }
+                                              ],
+                                      "kinh_bao_ho":  "#7fdcff",
+                                      "gang_tay":  "#111111",
+                                      "day_treo":  "#2a2a30",
+                                      "giay_doc":  {
+                                                       "kieu":  "de",
+                                                       "mau":  "#111113",
+                                                       "de":  "#141416",
+                                                       "vien":  "#2e2e34",
+                                                       "cao":  0.05
+                                                   }
+                                  },
+                   "nhom":  "dac-trung",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               },
+               {
+                   "id":  "nam-24-newsboy",
+                   "ten":  "Newsboy Đen Trắng",
+                   "gioi":  "nam",
+                   "icon":  "🎩",
+                   "qua":  "",
+                   "khop":  [
+
+                            ],
+                   "ten_en":  "Newsboy Mono",
+                   "ten_th":  "Newsboy Mono",
+                   "qua_en":  "Cap",
+                   "qua_th":  "หมวกแก๊ป",
+                   "giay":  "giay-08",
+                   "dang":  "nam-03-graffiti",
+                   "bst":  "dac-trung",
+                   "quan":  "quan-01",
+                   "mau_quan":  "#f2f2f4",
+                   "trang_phuc":  {
+                                      "toc":  "#3a2a20",
+                                      "vai":  [
+                                                  {
+                                                      "tu":  "Tops",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#1c1c22"
+                                                  },
+                                                  {
+                                                      "tu":  "Bottoms",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#f2f2f4"
+                                                  },
+                                                  {
+                                                      "tu":  "Shoes",
+                                                      "kieu":  "phang",
+                                                      "mau":  "#3a2418"
+                                                  }
+                                              ],
+                                      "mu_luoi_trai":  "#1c1c22",
+                                      "day_nguc":  {
+                                                       "kieu":  "da",
+                                                       "mau":  "#141416"
+                                                   },
+                                      "that_lung":  "#141416",
+                                      "giay_doc":  {
+                                                       "kieu":  "boot",
+                                                       "mau":  "#3a2418",
+                                                       "de":  "#1c1c22",
+                                                       "vien":  "#1c1c22",
+                                                       "cao":  0.03
+                                                   }
+                                  },
+                   "nhom":  "dac-trung",
+                   "mua":  {
+                               "qua":  "Vòng cổ tình bạn",
+                               "qua_en":  "Friendship Necklace",
+                               "xu":  10,
+                               "anh":  "qua-anh/vong-co.png",
+                               "icon":  "🧸"
+                           }
+               }
+           ],
+    "_ghi_chu_giay":  "giay = kiểu giày trong thư mục giay/ (giay-01 sneaker đen xanh, 02 bốt nâu đinh, 03 bốt đen buộc dây, 04 sneaker hồng, 05 bốt xanh xám, 06 cao gót, 07 bốt cao cổ, 08 giày quai cổ chân, 09 bốt nâu dài, 10 bốt cổ gập). mau_giay = màu nhuộm. Bỏ trống giay = giữ giày gốc của bộ đồ.",
+    "_ghi_chu_vo_long":  "vo_long = màu vớ lông xù ở ống chân (chỉ đồ nữ). Xoá dòng vo_long = không đeo.",
+    "_ghi_chu_quan":  "quan = kiểu quần trong thư mục quan/ (quan-01 jean ôm navy, 02 caro be, 03 caro xám punk, 04 quần trắng, 05 quần đỏ). mau_quan = màu nhuộm. Bỏ trống = giữ quần gốc.",
+    "qua_tung_bo":  false,
+    "_ghi_chu_trang_phuc":  "13/11: 20 bộ mới theo ảnh mẫu khách (trang_phuc + dang). 20 bộ cũ cất ở bo_cu_an.",
+    "_ghi_chu_mua":  "Quà mở tủ đồ: mỗi bộ có 1 món quà (mua). Tặng đúng món đó = được chọn 1 bộ (nhiều bộ cùng quà thì bình luận số bộ, vd 5). Đổi ở bảng điều khiển → Quà tủ đồ.",
+    "chan_mua":  [
+                     {
+                         "id":  "k1",
+                         "ten":  "Tim Hồng Bay",
+                         "ten_en":  "Flying Hearts",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     },
+                     {
+                         "id":  "k2",
+                         "ten":  "Sao Vàng Lấp Lánh",
+                         "ten_en":  "Golden Stars",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     },
+                     {
+                         "id":  "k3",
+                         "ten":  "Hoa Anh Đào",
+                         "ten_en":  "Sakura",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     },
+                     {
+                         "id":  "k4",
+                         "ten":  "Lửa Rực Cháy",
+                         "ten_en":  "Blazing Fire",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     },
+                     {
+                         "id":  "k5",
+                         "ten":  "Băng Tuyết",
+                         "ten_en":  "Ice Snow",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     },
+                     {
+                         "id":  "k6",
+                         "ten":  "Sấm Sét",
+                         "ten_en":  "Thunder",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     },
+                     {
+                         "id":  "k7",
+                         "ten":  "Bướm Tím",
+                         "ten_en":  "Purple Butterflies",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     },
+                     {
+                         "id":  "k8",
+                         "ten":  "Vương Miện VIP",
+                         "ten_en":  "VIP Crown",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     },
+                     {
+                         "id":  "k9",
+                         "ten":  "Nốt Nhạc",
+                         "ten_en":  "Music Notes",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     },
+                     {
+                         "id":  "k10",
+                         "ten":  "Kim Cương",
+                         "ten_en":  "Diamonds",
+                         "mua":  {
+                                     "qua":  "Khoai tây",
+                                     "qua_en":  "Potato",
+                                     "xu":  5,
+                                     "anh":  "",
+                                     "icon":  "🥔"
+                                 }
+                     }
+                 ],
+    "_ghi_chu_chan":  "10 hiệu ứng dưới chân bán như tủ đồ: chan_mua[].mua = quà mở. Nhiều kiểu cùng quà thì người xem bình luận C + số (C3). Đổi ở bảng điều khiển → Quà hiệu ứng chân.",
+    "_ghi_chu_djs":  "Kho 10 DJ (djs_kho). Admin chọn DJ bàn trái / bàn phải ở bảng điều khiển (mục 🎧 DJ). Áo/váy kiểu lua | lua_tim | lua_xanh = hoạ tiết lửa.",
+    "djs_kho":  [
+                    {
+                        "id":  "dj-nu-lua-do",
+                        "ten":  "Lửa Đỏ Hai Bím",
+                        "ten_en":  "Red Flame Twintails",
+                        "gioi":  "nu",
+                        "dang":  "nu-08-vay-sapphire",
+                        "mat":  "mat01",
+                        "toc_kieu":  "vs01",
+                        "bui_toc":  "#c8102a",
+                        "trang_phuc":  {
+                                           "toc":  "#c8102a",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#141418"
+                                                       }
+                                                   ],
+                                           "an_lop":  "Tops",
+                                           "ao_cup":  {
+                                                          "mau":  "#160404",
+                                                          "kieu":  "lua",
+                                                          "vien":  "#ffb02e",
+                                                          "no":  "#ffc42e",
+                                                          "tim":  true
+                                                      },
+                                           "vay_ngan":  {
+                                                            "mau":  "#160404",
+                                                            "kieu":  "om",
+                                                            "kieu2":  "lua",
+                                                            "that_lung":  "#ffc42e"
+                                                        },
+                                           "choker":  "#ffc42e",
+                                           "gang_dai":  "#141418"
+                                       },
+                        "trang_diem":  {
+                                           "phan":  "#b3122e",
+                                           "son":  "#c4124a",
+                                           "ma":  "#ff6f9a",
+                                           "phanDam":  0.65,
+                                           "sonDam":  0.85,
+                                           "mad":  0.3
+                                       }
+                    },
+                    {
+                        "id":  "dj-nu-lua-tim",
+                        "ten":  "Lửa Tím Bạch Kim",
+                        "ten_en":  "Purple Flame Platinum",
+                        "gioi":  "nu",
+                        "dang":  "nu-08-vay-sapphire",
+                        "mat":  "mat01",
+                        "toc_kieu":  "nu-07-vay-ruby",
+                        "trang_phuc":  {
+                                           "toc":  "#f2e2c4",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#141418"
+                                                       }
+                                                   ],
+                                           "an_lop":  "Tops",
+                                           "ao_cup":  {
+                                                          "mau":  "#0c0414",
+                                                          "kieu":  "lua_tim",
+                                                          "vien":  "#ff4fd8"
+                                                      },
+                                           "vay_ngan":  {
+                                                            "mau":  "#0c0414",
+                                                            "kieu":  "xep",
+                                                            "kieu2":  "lua_tim",
+                                                            "that_lung":  "#ff4fd8"
+                                                        },
+                                           "choker":  "#ff4fd8",
+                                           "vong_tay":  "#ff4fd8"
+                                       },
+                        "trang_diem":  {
+                                           "phan":  "#7d2aff",
+                                           "son":  "#d1105a",
+                                           "ma":  "#ff8fb8",
+                                           "phanDam":  0.7,
+                                           "sonDam":  0.85,
+                                           "mad":  0.32
+                                       }
+                    },
+                    {
+                        "id":  "dj-nu-bang",
+                        "ten":  "Lửa Băng Xanh",
+                        "ten_en":  "Ice Flame",
+                        "gioi":  "nu",
+                        "dang":  "nu-08-vay-sapphire",
+                        "mat":  "mat01",
+                        "toc_kieu":  "vs02",
+                        "trang_phuc":  {
+                                           "toc":  "#9fe8ff",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#141418"
+                                                       }
+                                                   ],
+                                           "an_lop":  "Tops",
+                                           "ao_cup":  {
+                                                          "mau":  "#06121c",
+                                                          "kieu":  "lua_xanh",
+                                                          "vien":  "#ffffff",
+                                                          "no":  "#9fe8ff"
+                                                      },
+                                           "vay_ngan":  {
+                                                            "mau":  "#06121c",
+                                                            "kieu":  "tang",
+                                                            "kieu2":  "lua_xanh",
+                                                            "vien":  "#9fe8ff"
+                                                        },
+                                           "choker":  "#9fe8ff",
+                                           "gang_dai":  "#e8f8ff"
+                                       },
+                        "trang_diem":  {
+                                           "phan":  "#3a9bd1",
+                                           "son":  "#c4124a",
+                                           "ma":  "#ff9cc4",
+                                           "phanDam":  0.6,
+                                           "sonDam":  0.8,
+                                           "mad":  0.3
+                                       }
+                    },
+                    {
+                        "id":  "dj-nu-vang",
+                        "ten":  "Vàng Kim Sang Chảnh",
+                        "ten_en":  "Gold Glam",
+                        "gioi":  "nu",
+                        "dang":  "nu-08-vay-sapphire",
+                        "mat":  "mat01",
+                        "toc_kieu":  "nu-06-vay-donut",
+                        "trang_phuc":  {
+                                           "toc":  "#ffd36b",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#141418"
+                                                       }
+                                                   ],
+                                           "an_lop":  "Tops",
+                                           "ao_cup":  {
+                                                          "mau":  "#ffc42e",
+                                                          "kieu":  "kimsa",
+                                                          "vien":  "#141418",
+                                                          "tim":  true
+                                                      },
+                                           "vay_ngan":  {
+                                                            "mau":  "#141418",
+                                                            "kieu":  "om",
+                                                            "that_lung":  "#ffc42e"
+                                                        },
+                                           "kinh_ram":  "#141418",
+                                           "vong_tay":  "#ffc42e",
+                                           "choker":  "#141418"
+                                       },
+                        "trang_diem":  {
+                                           "phan":  "#b07a1a",
+                                           "son":  "#a50020",
+                                           "ma":  "#ff8f8f",
+                                           "phanDam":  0.6,
+                                           "sonDam":  0.85,
+                                           "mad":  0.3
+                                       }
+                    },
+                    {
+                        "id":  "dj-nu-neon",
+                        "ten":  "Neon Chanh Đêm",
+                        "ten_en":  "Lime Neon Night",
+                        "gioi":  "nu",
+                        "dang":  "nu-08-vay-sapphire",
+                        "mat":  "mat01",
+                        "toc_kieu":  "vs05",
+                        "trang_phuc":  {
+                                           "toc":  "#39ff88",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#141418"
+                                                       }
+                                                   ],
+                                           "an_lop":  "Tops",
+                                           "ao_cup":  {
+                                                          "mau":  "#0d0d10",
+                                                          "kieu":  "bong",
+                                                          "vien":  "#39ff88",
+                                                          "no":  "#39ff88"
+                                                      },
+                                           "vay_ngan":  {
+                                                            "mau":  "#39ff88",
+                                                            "kieu":  "xoe",
+                                                            "vien":  "#0d0d10"
+                                                        },
+                                           "choker":  "#39ff88",
+                                           "gang_dai":  "#0d0d10"
+                                       },
+                        "trang_diem":  {
+                                           "phan":  "#1f9d55",
+                                           "son":  "#d1105a",
+                                           "ma":  "#ff9cc4",
+                                           "phanDam":  0.6,
+                                           "sonDam":  0.8,
+                                           "mad":  0.3
+                                       }
+                    },
+                    {
+                        "id":  "dj-nam-lua",
+                        "ten":  "Lửa Đen",
+                        "ten_en":  "Black Flame",
+                        "gioi":  "nam",
+                        "dang":  "nam-03-graffiti",
+                        "trang_phuc":  {
+                                           "toc":  "#141418",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Tops",
+                                                           "kieu":  "lua",
+                                                           "mau":  "#141418"
+                                                       },
+                                                       {
+                                                           "tu":  "Bottoms",
+                                                           "kieu":  "phang",
+                                                           "mau":  "#141418"
+                                                       },
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#141418"
+                                                       }
+                                                   ],
+                                           "kinh_ram":  "#141418",
+                                           "day_chuyen":  "#ffc42e"
+                                       }
+                    },
+                    {
+                        "id":  "dj-nam-bac",
+                        "ten":  "Bạc Cyber",
+                        "ten_en":  "Silver Cyber",
+                        "gioi":  "nam",
+                        "dang":  "nam-08-khoac-phoi-mau",
+                        "trang_phuc":  {
+                                           "toc":  "#e8e8f0",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Tops",
+                                                           "kieu":  "holo",
+                                                           "mau":  "#d8dee8"
+                                                       },
+                                                       {
+                                                           "tu":  "Bottoms",
+                                                           "kieu":  "phang",
+                                                           "mau":  "#2a3038"
+                                                       },
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#2a3038"
+                                                       }
+                                                   ],
+                                           "giap":  {
+                                                        "mau":  "#d8dee8",
+                                                        "neon":  "#3cd8ff"
+                                                    },
+                                           "kinh_bao_ho":  "#3cd8ff",
+                                           "gang_tay":  "#222228"
+                                       }
+                    },
+                    {
+                        "id":  "dj-nam-do",
+                        "ten":  "Đỏ Rượu Choàng Đen",
+                        "ten_en":  "Wine Red Cape",
+                        "gioi":  "nam",
+                        "dang":  "nam-06-ao-khoac-tim",
+                        "trang_phuc":  {
+                                           "toc":  "#c8102a",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Tops",
+                                                           "kieu":  "kimsa",
+                                                           "mau":  "#8a0a1e"
+                                                       },
+                                                       {
+                                                           "tu":  "Bottoms",
+                                                           "kieu":  "phang",
+                                                           "mau":  "#141418"
+                                                       },
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#141418"
+                                                       }
+                                                   ],
+                                           "ao_choang":  "#141418",
+                                           "mu_luoi_trai":  "#8a0a1e",
+                                           "mu_nguoc":  true,
+                                           "day_chuyen":  "#ffc42e"
+                                       }
+                    },
+                    {
+                        "id":  "dj-nam-vang",
+                        "ten":  "Vàng Hip Hop",
+                        "ten_en":  "Gold Hip Hop",
+                        "gioi":  "nam",
+                        "dang":  "nam-02-neon-track",
+                        "trang_phuc":  {
+                                           "toc":  "#f2d9a0",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Tops",
+                                                           "kieu":  "kimsa",
+                                                           "mau":  "#ffc42e"
+                                                       },
+                                                       {
+                                                           "tu":  "Bottoms",
+                                                           "kieu":  "phang",
+                                                           "mau":  "#141418"
+                                                       },
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#ffc42e"
+                                                       }
+                                                   ],
+                                           "xich_nguc":  "#ffc42e",
+                                           "kinh_ram":  "#3a2a00",
+                                           "mu_luoi_trai":  "#141418"
+                                       }
+                    },
+                    {
+                        "id":  "dj-nam-tim",
+                        "ten":  "Lửa Tím Neon",
+                        "ten_en":  "Purple Flame Neon",
+                        "gioi":  "nam",
+                        "dang":  "nam-10-camo-neon",
+                        "trang_phuc":  {
+                                           "toc":  "#b44cff",
+                                           "vai":  [
+                                                       {
+                                                           "tu":  "Tops",
+                                                           "kieu":  "lua_tim",
+                                                           "mau":  "#0c0414"
+                                                       },
+                                                       {
+                                                           "tu":  "Bottoms",
+                                                           "kieu":  "phang",
+                                                           "mau":  "#0c0414"
+                                                       },
+                                                       {
+                                                           "tu":  "Shoes",
+                                                           "kieu":  "bong",
+                                                           "mau":  "#0c0414"
+                                                       }
+                                                   ],
+                                           "gang_tay":  "#ff4fd8",
+                                           "kinh_bao_ho":  "#ff4fd8"
+                                       }
+                    }
+                ],
+    "hanh_dong_mac_dinh":  {
+                               "_ghi_chu":  "Mỗi việc gắn 1 món quà TikTok. qua = tên hiện trên màn hình, qua_en = tên TikTok gửi qua luồng dữ liệu, xu = giá. Đổi ở bảng điều khiển → 🎁 Bảng quà. Quà bất kỳ hoặc 100 tim = vào sàn + lên trước nhảy 10 giây.",
+                               "san_khau":  {
+                                                "ten":  "Nhảy solo trên bục",
+                                                "icon":  "🌹",
+                                                "qua":  "Rosa",
+                                                "khop":  [
+                                                             "rosa"
+                                                         ],
+                                                "giay":  15,
+                                                "ten_en":  "Solo Stage 10s",
+                                                "ten_th":  "โซโล่บนเวที 10 วิ",
+                                                "qua_en":  "Rosa",
+                                                "qua_th":  "Rosa",
+                                                "xu":  10,
+                                                "anh":  "qua-anh/rosa.png",
+                                                "ten_zh":  [
+                                                               "单人舞台独舞 10秒",
+                                                               "罗莎玫瑰"
+                                                           ],
+                                                "qua_zh":  [
+                                                               "单人舞台独舞 10秒",
+                                                               "罗莎玫瑰"
+                                                           ]
+                                            },
+                               "buc_doi":  {
+                                               "ten":  "Lên bục nhảy đôi 10 giây",
+                                               "icon":  "🧴",
+                                               "qua":  "Nước hoa",
+                                               "khop":  [
+                                                            "nuoc hoa",
+                                                            "perfume"
+                                                        ],
+                                               "giay":  22,
+                                               "ten_en":  "Couple Dance",
+                                               "ten_th":  "เต้นคู่",
+                                               "qua_en":  "Perfume",
+                                               "qua_th":  "Perfume",
+                                               "xu":  20,
+                                               "anh":  "qua-anh/nuoc-hoa.png",
+                                               "ten_zh":  [
+                                                              "双人舞台共舞 10秒",
+                                                              "香水"
+                                                          ],
+                                               "qua_zh":  [
+                                                              "双人舞台共舞 10秒",
+                                                              "香水"
+                                                          ]
+                                           },
+                               "lang_man":  {
+                                                "ten":  "Nhảy đôi lãng mạn 15 giây",
+                                                "icon":  "🍩",
+                                                "qua":  "Bánh vòng",
+                                                "khop":  [
+                                                             "banh vong",
+                                                             "doughnut",
+                                                             "donut"
+                                                         ],
+                                                "giay":  30,
+                                                "ten_en":  "Romantic Duet",
+                                                "ten_th":  "เต้นคู่โรแมนติก",
+                                                "qua_en":  "Doughnut",
+                                                "qua_th":  "Doughnut",
+                                                "xu":  30,
+                                                "anh":  "qua-anh/banh-vong.png",
+                                                "ten_zh":  [
+                                                               "浪漫双人舞 15秒",
+                                                               "甜甜圈"
+                                                           ],
+                                                "qua_zh":  [
+                                                               "浪漫双人舞 15秒",
+                                                               "甜甜圈"
+                                                           ]
+                                            },
+                               "party":  {
+                                             "ten":  "PARTY TIME",
+                                             "icon":  "💐",
+                                             "qua":  "Bó hoa",
+                                             "khop":  [
+                                                          "bo hoa",
+                                                          "bouquet",
+                                                          "flower bouquet"
+                                                      ],
+                                             "giay":  35,
+                                             "ten_en":  "PARTY TIME",
+                                             "ten_th":  "PARTY TIME",
+                                             "qua_en":  "Bouquet",
+                                             "qua_th":  "Bouquet",
+                                             "xu":  100,
+                                             "anh":  "qua-anh/bo-hoa.png",
+                                             "ten_zh":  [
+                                                            "狂欢派对时间",
+                                                            "花束"
+                                                        ],
+                                             "qua_zh":  [
+                                                            "狂欢派对时间",
+                                                            "花束"
+                                                        ]
+                                         },
+                               "chup_anh":  {
+                                                "ten":  "Chụp ảnh đơn",
+                                                "icon":  "🌹",
+                                                "qua":  "Hoa hồng",
+                                                "khop":  [
+                                                             "hoa hong",
+                                                             "rose"
+                                                         ],
+                                                "ten_en":  "Solo Photo",
+                                                "ten_th":  "ถ่ายรูปเดี่ยว",
+                                                "qua_en":  "Rose",
+                                                "qua_th":  "Rose",
+                                                "xu":  1,
+                                                "anh":  "qua-anh/hoa-hong.png",
+                                                "ten_zh":  [
+                                                               "单人拍照",
+                                                               "玫瑰花"
+                                                           ],
+                                                "qua_zh":  [
+                                                               "单人拍照",
+                                                               "玫瑰花"
+                                                           ]
+                                            },
+                               "chup_doi":  {
+                                                "ten":  "Chụp ảnh đôi",
+                                                "icon":  "🍑",
+                                                "qua":  "quả đào",
+                                                "khop":  [
+                                                             "qua dao",
+                                                             "peach"
+                                                         ],
+                                                "ten_en":  "Couple Photo",
+                                                "ten_th":  "ถ่ายรูปคู่",
+                                                "qua_en":  "Peach",
+                                                "qua_th":  "Peach",
+                                                "xu":  5,
+                                                "anh":  "qua-anh/qua-dao.png",
+                                                "ten_zh":  [
+                                                               "双人合照",
+                                                               "桃子"
+                                                           ],
+                                                "qua_zh":  [
+                                                               "双人合照",
+                                                               "桃子"
+                                                           ]
+                                            },
+                               "doi_gioi":  {
+                                                "ten":  "Đổi đồ và giới tính",
+                                                "icon":  "🎮",
+                                                "qua":  "GG",
+                                                "khop":  [
+                                                             "gg"
+                                                         ],
+                                                "ten_en":  "Swap Gender",
+                                                "ten_th":  "สลับเพศ",
+                                                "qua_en":  "GG",
+                                                "qua_th":  "GG",
+                                                "xu":  1,
+                                                "anh":  "qua-anh/gg.png",
+                                                "ten_zh":  [
+                                                               "切换服装与性别",
+                                                               "GG"
+                                                           ],
+                                                "qua_zh":  [
+                                                               "切换服装与性别",
+                                                               "GG"
+                                                           ]
+                                            },
+                               "_ghi_chu_ghep":  "Nhảy đôi, Nhảy đôi lãng mạn, Chụp ảnh đôi: người tặng chờ 1 bạn KHÁC GIỚI tặng cùng quà để ghép cặp; quá 2 phút tự ghép với 1 bạn khác giới trên sàn (đổi số phút: ?ghep=giây).",
+                               "chan":  {
+                                            "ten":  "Hiệu ứng dưới chân",
+                                            "ten_en":  "Foot Glow",
+                                            "ten_th":  "แสงใต้เท้า",
+                                            "icon":  "🎵",
+                                            "qua":  "TikTok",
+                                            "khop":  [
+                                                         "tiktok"
+                                                     ],
+                                            "xu":  1,
+                                            "qua_en":  "TikTok",
+                                            "da_xac_nhan":  true,
+                                            "qua_th":  "TikTok",
+                                            "anh":  "qua-anh/tiktok.png",
+                                            "ten_zh":  [
+                                                           "脚底光环特效",
+                                                           "TikTok"
+                                                       ],
+                                            "qua_zh":  [
+                                                           "脚底光环特效",
+                                                           "TikTok"
+                                                       ]
+                                        },
+                               "zoom":  {
+                                            "ten":  "Zoom ưu tiên 5 giây",
+                                            "ten_en":  "Priority Zoom 5s",
+                                            "ten_th":  "ซูมพิเศษ 5 วิ",
+                                            "icon":  "🫰",
+                                            "qua":  "Bắn tim",
+                                            "khop":  [
+                                                         "ban tim",
+                                                         "finger heart"
+                                                     ],
+                                            "xu":  5,
+                                            "giay":  10,
+                                            "qua_en":  "Finger Heart",
+                                            "qua_th":  "Finger Heart",
+                                            "anh":  "qua-anh/ban-tim.png",
+                                            "ten_zh":  [
+                                                           "专属特写镜头 5秒",
+                                                           "比心"
+                                                       ],
+                                            "qua_zh":  [
+                                                           "专属特写镜头 5秒",
+                                                           "比心"
+                                                       ]
+                                        },
+                               "doi_do":  {
+                                              "ten":  "Đổi đồ mới (quần áo + tóc)",
+                                              "ten_en":  "New Outfit",
+                                              "ten_th":  "ชุดใหม่",
+                                              "icon":  "🍨",
+                                              "qua":  "Bing Chilling",
+                                              "khop":  [
+                                                           "bing chilling"
+                                                       ],
+                                              "xu":  5,
+                                              "qua_en":  "Bing Chilling",
+                                              "qua_th":  "Bing Chilling",
+                                              "anh":  "qua-anh/bing-chilling.png",
+                                              "ten_zh":  [
+                                                             "更换新套装（服装+发型）",
+                                                             "冰淇淋"
+                                                         ],
+                                              "qua_zh":  [
+                                                             "更换新套装（服装+发型）",
+                                                             "冰淇淋"
+                                                         ]
+                                          },
+                               "canh":  {
+                                            "ten":  "Thêm cánh",
+                                            "ten_en":  "Wings",
+                                            "ten_th":  "ปีก",
+                                            "icon":  "👌",
+                                            "qua":  "OK",
+                                            "khop":  [
+                                                         "ok",
+                                                         "okay"
+                                                     ],
+                                            "xu":  5,
+                                            "qua_en":  "OK",
+                                            "qua_th":  "OK",
+                                            "anh":  "qua-anh/ok.png",
+                                            "ten_zh":  [
+                                                           "佩戴翅膀",
+                                                           "OK"
+                                                       ],
+                                            "qua_zh":  [
+                                                           "佩戴翅膀",
+                                                           "OK"
+                                                       ]
+                                        }
+                           }
+}
